@@ -1,0 +1,1 @@
+Gentle scroll animation: short 0.42-second fade and 9px rise on major headings only. No blur, stagger or animated individual dish cards. Respects reduced-motion preferences. Extract all files together. Visual in this file was generated with Microsoft Copilot.
